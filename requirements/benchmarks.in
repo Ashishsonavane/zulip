@@ -1,0 +1,4 @@
+# Requirements for running CodSpeed benchmarks
+# See https://codspeed.io/docs/benchmarks/python for details
+pytest
+pytest-codspeed~=4.3.0
